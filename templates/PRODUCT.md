@@ -1,0 +1,13 @@
+# Product context
+- Product / service:
+- Primary audience and job to be done:
+- Secondary audiences and accessibility needs:
+- Primary workflow or conversion:
+- User context (device, time pressure, expertise):
+- Value proposition / differentiators (verified):
+- Business goals and success metrics:
+- Risk, privacy, regulatory or content constraints:
+- Existing stack and assets:
+- Evidence / research:
+- Assumptions to validate:
+- Page archetypes and design intensity by page:
