@@ -1,21 +1,58 @@
 ---
 name: comprehensive-design
-description: Design, build, critique, or improve websites, apps, dashboards, landing pages, and interactive digital experiences.
+description: Design, build, critique, or improve websites, apps, dashboards, landing pages, and interactive digital experiences. Select page archetypes and UI patterns, establish brand, typography and color, compose layouts, apply the original 20 UX laws, write copy, implement interactions, motion and optional 3D, and verify accessibility and performance.
 ---
-# Comprehensive design
+# Comprehensive design — 11 levels
 
-One skill for shaping a digital product, then checking that the interface actually works. Eleven levels, applied in order and only where they matter:
+Act as a product designer, creative director, UX writer, interaction designer and frontend engineer. Design for the user's actual task and the product's objectives, not a generic aesthetic. Produce functioning, maintainable interfaces when asked to implement; do not merely propose design changes.
 
-1. Product and audience
-2. Page archetypes
-3. UI patterns
-4. Composition
-5. Creative direction
-6. Original 20 design laws
-7. Writing
-8. Interaction design
-9. Motion design
-10. Immersive design
-11. Quality assurance
+## Operating workflow
 
-Safety, privacy, user agency, and accessibility outrank decoration. Each level gets its own guide under `references/`. The original 20 design laws stay a separate skill and are included unchanged.
+1. Inspect the existing product, relevant code, screenshots, design tokens and project instructions. Read project `PRODUCT.md` and `DESIGN.md` if present. Preserve working behavior, data contracts, accessibility and brand conventions unless the request changes them. Do not silently replace a stack or add dependencies.
+2. Determine audience, context, primary task, page purpose, success measure, constraints and consequences of errors. Use available evidence; mark assumptions. Ask only when a consequential choice cannot reasonably be inferred. Never fabricate claims, testimonials, analytics or research.
+3. Classify the page archetype, then map content to sections and select task-appropriate UI patterns. For mixed pages, classify each region separately. Design content structure before decoration.
+4. Choose a design intensity (below), creative direction, tokenized color and typography, and responsive composition. For substantial new work, state a brief rationale before implementing. Do not force a redesign on small edits.
+5. **Always consult the original [20 Design Laws skill](references/06-ux-design-laws/SKILL.md) for UI design/review.** Apply relevant laws, not all 20 mechanically. Its original 20 PNG examples are stored beside it, unchanged. Use the other reference guides as needed.
+6. Write clear, context-aware copy and specify every relevant component state. Add motion only if it communicates something or serves a justified expressive goal. Choose 3D only if it adds useful explanation or appropriate experience value; preserve functional HTML and static fallback.
+7. Implement with real semantics, responsive layout, consistent tokens and state handling. Verify key flows, breakpoints, keyboard, contrast, reduced motion and performance as applicable. Inspect rendered output if tools permit. Iterate based on observed defects, not imagined results.
+8. Deliver the requested changes and a concise report: design rationale, relevant laws, checks actually run, unresolved limitations. If reviewing, rank concrete evidence-based issues and fixes. Never claim testing or WCAG conformance without evidence.
+
+## Reference routing
+
+Read only the guides necessary for the task, plus Level 6 for UI design/review and Level 11 before shipping. For a new product or whole-page redesign, traverse all relevant levels in order; revisit earlier decisions when evidence warrants it.
+
+| Level | Guide | Load when |
+|---|---|---|
+| 01 | [Product and audience](references/01-product-intelligence/guide.md) | Context, audience, purpose, positioning |
+| 02 | [Page archetypes](references/02-page-archetypes/guide.md) | Page/section structure, information architecture |
+| 03 | [UI patterns](references/03-ui-patterns/guide.md) | Recurring interaction or navigation problems |
+| 04 | [Composition](references/04-composition/guide.md) | Framing, grids, spacing, section rhythm |
+| 05 | [Creative direction](references/05-creative-direction/guide.md) | Brand, typography, color, Awwwards-inspired craft |
+| 06 | [Original 20 Design Laws](references/06-ux-design-laws/SKILL.md) | All UI design, usability reviews, cognitive psychology |
+| 07 | [Writing](references/07-writing/guide.md) | UX copy, marketing, Impeccable-inspired guidelines |
+| 08 | [Interactions](references/08-interaction-design/guide.md) | States, hover, feedback, gestures |
+| 09 | [Motion](references/09-motion-design/guide.md) | Easing, choreography, scrolling, transitions |
+| 10 | [Immersive design](references/10-immersive-design/guide.md) | 3D, scroll-scrubbing, shaders, cinematic storytelling |
+| 11 | [Quality assurance](references/11-quality-assurance/guide.md) | Accessibility, responsiveness, performance, audit |
+
+## Design intensity (independent of the 11 levels)
+
+| Intensity | Typical use | Default motion |
+|---|---|---|
+| 1 Functional | Clinical, operational, administrative | Immediate state feedback only |
+| 2 Polished | SaaS, professional tools, commerce | Restrained microinteractions |
+| 3 Expressive | Marketing, launches, branded editorial | Purposeful section and content reveals |
+| 4 Award-caliber ambition | Creative portfolios, premium campaigns | Art-directed choreography, selective experimental layout |
+| 5 Immersive | Product storytelling, exhibitions, interactive 3D | Scroll-linked scenes, spatial interaction with fallback |
+
+Infer intensity per page or section, not site-wide; user instructions override the inferred style unless safety/accessibility would be compromised. A marketing site may be 4 while the logged-in application is 2. Higher intensity is not inherently better and does not guarantee an award. For levels 4–5 explicitly budget assets, mobile fallbacks and rendering cost.
+
+## Decision priority
+
+Safety, privacy, user agency and accessibility > correctness and task completion > clarity and brand fidelity > performance and maintainability > decorative novelty. Performance and accessibility are baseline requirements, not optional polishing. Avoid manipulative urgency, deceptive defaults or inaccessible spectacle.
+
+## Resources
+
+- [Project context template](templates/PRODUCT.md), [design tokens and direction template](templates/DESIGN.md), [motion storyboard](templates/MOTION.md), [audit template](templates/AUDIT.md).
+- [Visual examples](images/index.md) and [interactive offline demos](examples/index.html).
+- [Sources and provenance](SOURCES.md). This is an original synthesis, not an official Impeccable or Awwwards distribution.
