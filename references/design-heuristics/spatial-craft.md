@@ -1,0 +1,13 @@
+# Spatial craft and composition
+- **4/8-point spacing:** Use a shared scale such as 4, 8, 12, 16, 24, 32, 48, 64. Larger steps organize sections, smaller ones align components. Permit fine optical corrections, border widths and responsive fluid dimensions; do not force every pixel onto a grid.
+- **Framing:** Use a shared bounded region for items that genuinely belong together (form labels, controls, status, contextual actions). Use a consistent inset, gap, border or subtle surface; avoid card-within-card-within-card. Related elements should be closer than unrelated ones. Use whitespace before adding a line or box.
+- **Section rhythm:** Alternate neutral, lightly tinted or high-contrast background only to mark meaningful transitions. Combine with consistent content width and aligned grid edges. Do not alternate for its own sake or break a reading sequence.
+- **Grid and composition:** Select column count and density based on the archetype and task. Rule of thirds can place imagery or focal points; golden-ratio proportions can seed editorial compositions, but neither is a required layout law. Use responsive content-driven breakpoints instead of fixed desktop proportions.
+- **Optical alignment:** Balance visible shapes, icon stroke weights and whitespace. Align text baselines, align numerical columns, check centers of asymmetrical icons. Buttons typically need more horizontal than vertical padding; preserve minimum touch targets and long-label wrapping.
+- **Nested radius:** For uniformly inset concentric corners, start with `inner-radius = max(0, outer-radius - inset)`. Example outer 24px, inset 12px, inner 12px. Different geometry, borders and asymmetric padding may require adjustment. Do not impose this on unrelated containers.
+- **Layering and figure-ground:** Use subtle borders and tonal surfaces for grouping; reserve elevation for actual layering (menus, dialogs, drag feedback). Multiple subtle shadows can create depth; don't rely on shadows alone for necessary boundaries. Keep foreground distinguishable from background.
+- **Scanning:** F-shaped scanning is an observed tendency on certain text-heavy pages, not a rule for every user; a Z-like composition can support a simple hero. Put important information early and use meaningful headings rather than forcing eye movement. Adapt to language direction and actual task.
+
+![Concentric radii, baseline and spacing](../../images/heuristics/spatial-craft.svg)
+
+**Acceptance:** Related groups are obvious, spacing scale is consistent, nested corners look coherent, desktop and mobile retain hierarchy, and decorative framing does not overwhelm content.
