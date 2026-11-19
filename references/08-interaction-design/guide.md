@@ -35,3 +35,7 @@ Use real tokens with verified contrast; select semantic HTML and actual disabled
 
 ## Acceptance
 Every actionable component has appropriate feedback and state semantics. Test keyboard, touch, double submission, slow/failing network, focus return, reduced motion and recovery. Do not make any core task depend on animation finishing.
+
+## Practical craft references
+- [Component Craft](../design-heuristics/component-craft.md)
+- [Motion Craft](../design-heuristics/motion-craft.md)

@@ -24,3 +24,7 @@ Set project-specific budgets for images, JS, fonts and 3D. Optimize critical con
 - Animation everywhere, excessive stagger, forced scrolling, heavyweight 3D without fallbacks, layout shift, unnecessary dependencies.
 
 Use [audit template](../../templates/AUDIT.md). Use [contrast checker](../../examples/contrast.html) to test solid sRGB pairs; it does not verify all WCAG requirements.
+
+## Practical craft references
+- [Visual Quality](../design-heuristics/visual-quality.md)
+- [Color Harmony](../design-heuristics/color-harmony.md)

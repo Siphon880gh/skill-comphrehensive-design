@@ -18,3 +18,7 @@ Separate major page sections through whitespace, heading, layout variation, a to
 
 ## Acceptance
 At a glance, can users tell which elements belong together and where each section begins? Does the same hierarchy survive mobile reflow, 200% zoom, long text and empty data? Remove containers that convey no relationship.
+
+## Practical craft references
+- [Spatial Craft](../design-heuristics/spatial-craft.md)
+- [Typography Craft](../design-heuristics/typography-craft.md)

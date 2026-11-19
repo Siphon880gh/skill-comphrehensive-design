@@ -30,3 +30,9 @@ Avoid generic AI aesthetic by making a clear concept and composing for the real 
 
 ## Acceptance
 Can the visual direction be explained in relation to the brand and audience? Are font roles consistent, contrast verified, assets licensed and responsive? Does novelty strengthen the content rather than compete with it?
+
+## Practical craft references
+- [Color Distribution](../design-heuristics/color-distribution.md)
+- [Color Harmony](../design-heuristics/color-harmony.md)
+- [Typography Craft](../design-heuristics/typography-craft.md)
+- [Visual Quality](../design-heuristics/visual-quality.md)

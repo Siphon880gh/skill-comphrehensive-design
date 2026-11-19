@@ -26,3 +26,6 @@ Open [easing demo](../../examples/easing.html) and [scroll demo](../../examples/
 
 ## Acceptance
 Motion has a stated purpose, is interruptible where needed, doesn't block interaction or reading, respects reduced motion, avoids layout shifts and stays smooth on target devices. Measure rather than assume animation performance.
+
+## Practical craft references
+- [Motion Craft](../design-heuristics/motion-craft.md)

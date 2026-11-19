@@ -29,3 +29,9 @@ Prefer existing project stack. CSS-only depth is sufficient for many effects. Th
 
 ## Acceptance
 User can understand and complete the page without 3D. Keyboard, touch, backward scroll, resizing, reduced motion, loading failure and context loss have usable behavior. Test performance, memory and visual continuity on representative devices. No unsupported claim of GPU performance or accessibility.
+
+## Practical craft references
+- [Motion Craft](../design-heuristics/motion-craft.md)
+
+## User choice gate
+For new creative experiences, offer none, CSS depth, scroll-triggered 3D, scroll-controlled 3D or direct interactive 3D when the choice matters. Follow [design orchestration](../design-orchestration.md). Never infer that a high design intensity requires a 3D dependency; preserve accessible content and fallback.
