@@ -33,3 +33,7 @@ Original instructional SVG diagrams (editable, scalable); the original 20 PNGs a
 ## Original 20 laws overview
 
 ![20 laws preview](20-design-laws-preview.png)
+
+## Practical craft
+- [Color distribution and accent hierarchy](heuristics/color-distribution.svg)
+- [Spatial and typography craft](heuristics/spatial-craft.svg)
