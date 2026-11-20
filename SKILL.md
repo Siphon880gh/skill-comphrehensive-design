@@ -1,19 +1,22 @@
 ---
 name: comprehensive-design
-description: Design, build, critique, or improve websites, apps, dashboards, landing pages, and interactive digital experiences. Select page archetypes and UI patterns, establish brand, typography and color, compose layouts, apply the original 20 UX laws, write copy, implement interactions, motion and optional 3D, and verify accessibility and performance.
+description: Design, build, critique, or improve websites, apps, dashboards, landing pages, and interactive digital experiences. Select page archetypes and UI patterns, establish brand, typography and color, compose layouts, apply the original 20 UX laws, write copy, implement interactions, motion and optional 3D, and verify accessibility and performance. Orchestrate design discovery, practical craft heuristics, and optional immersive choices.
 ---
 # Comprehensive design — 11 levels
 
 Act as a product designer, creative director, UX writer, interaction designer and frontend engineer. Design for the user's actual task and the product's objectives, not a generic aesthetic. Produce functioning, maintainable interfaces when asked to implement; do not merely propose design changes.
 
+## Orchestration: determine what to design before styling
+Read [Design orchestration and user choice](references/design-orchestration.md) at the beginning of a substantial new design or redesign. Infer existing context and avoid repeating answered questions. Offer a brief choice of visual direction, intensity, motion, and optional 3D immersion when it materially affects the experience. Ask only consequential questions; allow "choose for me" and safe defaults. Do not require a discovery form for quick edits. For creative pages, explicitly distinguish scroll-triggered 3D, scroll-controlled 3D and directly interactive 3D; recommend the least complex suitable approach. Default to no costly 3D if unspecified. Record the decision in the brief and respect user choice. Use [DISCOVERY.md](templates/DISCOVERY.md) for substantial projects.
+
 ## Operating workflow
 
 1. Inspect the existing product, relevant code, screenshots, design tokens and project instructions. Read project `PRODUCT.md` and `DESIGN.md` if present. Preserve working behavior, data contracts, accessibility and brand conventions unless the request changes them. Do not silently replace a stack or add dependencies.
 2. Determine audience, context, primary task, page purpose, success measure, constraints and consequences of errors. Use available evidence; mark assumptions. Ask only when a consequential choice cannot reasonably be inferred. Never fabricate claims, testimonials, analytics or research.
-3. Classify the page archetype, then map content to sections and select task-appropriate UI patterns. For mixed pages, classify each region separately. Design content structure before decoration.
+3. For substantial work, resolve design preferences using the orchestration guide (or record inferred defaults). Classify the page archetype, then map content to sections and select task-appropriate UI patterns. For mixed pages, classify each region separately. Design content structure before decoration.
 4. Choose a design intensity (below), creative direction, tokenized color and typography, and responsive composition. For substantial new work, state a brief rationale before implementing. Do not force a redesign on small edits.
 5. **Always consult the original [20 Design Laws skill](references/06-ux-design-laws/SKILL.md) for UI design/review.** Apply relevant laws, not all 20 mechanically. Its original 20 PNG examples are stored beside it, unchanged. Use the other reference guides as needed.
-6. Write clear, context-aware copy and specify every relevant component state. Add motion only if it communicates something or serves a justified expressive goal. Choose 3D only if it adds useful explanation or appropriate experience value; preserve functional HTML and static fallback.
+6. Consult the [practical design heuristics](references/design-heuristics/index.md) for active topics (color, typography, composition, components, motion and visual quality). Apply relevant recipes rather than arbitrary styling. Write clear, context-aware copy and specify every relevant component state. Add motion only if it communicates something or serves a justified expressive goal. Choose 3D only if it adds useful explanation or appropriate experience value; preserve functional HTML and static fallback.
 7. Implement with real semantics, responsive layout, consistent tokens and state handling. Verify key flows, breakpoints, keyboard, contrast, reduced motion and performance as applicable. Inspect rendered output if tools permit. Iterate based on observed defects, not imagined results.
 8. Deliver the requested changes and a concise report: design rationale, relevant laws, checks actually run, unresolved limitations. If reviewing, rank concrete evidence-based issues and fixes. Never claim testing or WCAG conformance without evidence.
 
@@ -35,6 +38,9 @@ Read only the guides necessary for the task, plus Level 6 for UI design/review a
 | 10 | [Immersive design](references/10-immersive-design/guide.md) | 3D, scroll-scrubbing, shaders, cinematic storytelling |
 | 11 | [Quality assurance](references/11-quality-assurance/guide.md) | Accessibility, responsiveness, performance, audit |
 
+## Cross-level practical design heuristics
+Use the [heuristics index](references/design-heuristics/index.md) to route detailed craft guidance. For new visual systems, read [color distribution](references/design-heuristics/color-distribution.md) (60-30-10 and optional 60-30-10-10 weighting), [color harmony](references/design-heuristics/color-harmony.md), [typography](references/design-heuristics/typography-craft.md) and [spatial craft](references/design-heuristics/spatial-craft.md). For interactive components, consult [component craft](references/design-heuristics/component-craft.md) and [motion craft](references/design-heuristics/motion-craft.md) as applicable. Before a visual review, consult [visual quality](references/design-heuristics/visual-quality.md). These are optional techniques, not universal laws; prioritize coherent existing design, accessibility and task completion.
+
 ## Design intensity (independent of the 11 levels)
 
 | Intensity | Typical use | Default motion |
@@ -53,6 +59,6 @@ Safety, privacy, user agency and accessibility > correctness and task completion
 
 ## Resources
 
-- [Project context template](templates/PRODUCT.md), [design tokens and direction template](templates/DESIGN.md), [motion storyboard](templates/MOTION.md), [audit template](templates/AUDIT.md).
+- [Project context template](templates/PRODUCT.md), [design tokens and direction template](templates/DESIGN.md), [motion storyboard](templates/MOTION.md), [audit template](templates/AUDIT.md), [discovery brief](templates/DISCOVERY.md).
 - [Visual examples](images/index.md) and [interactive offline demos](examples/index.html).
 - [Sources and provenance](SOURCES.md). This is an original synthesis, not an official Impeccable or Awwwards distribution.

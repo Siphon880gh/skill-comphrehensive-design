@@ -12,3 +12,9 @@ One orchestrating AI skill with eleven modular references. Includes the **comple
 Open `examples/index.html` in a browser for local demos. The Three.js sample is optional and requires a package install; see its README. Visual guides are in `images/index.md`. The original Level 06 skill can also be installed independently by copying its directory (rename folder `20-design-laws` if required by your agent).
 
 This is not the official Impeccable or Awwwards skill. The package includes original guidance inspired by those references, not upstream commands/hooks or site assets. See `SOURCES.md`.
+
+## Version 2 additions
+- [Design orchestration](references/design-orchestration.md): a lightweight discovery dialogue and optional immersive choices for consequential design tasks. Skip discovery for quick edits and respect prior decisions.
+- [Practical design heuristics](references/design-heuristics/index.md): seven specialist modules, including 60-30-10 and optional four-role color weighting, color science, typography, spacing, component craft, motion and independent visual quality review.
+- [Discovery brief](templates/DISCOVERY.md): record choices, recommendations and assumptions.
+- Two original SVG craft illustrations. No third-party skill code or instructions have been bundled.
