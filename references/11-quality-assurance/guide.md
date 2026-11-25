@@ -28,3 +28,7 @@ Use [audit template](../../templates/AUDIT.md). Use [contrast checker](../../exa
 ## Practical craft references
 - [Visual Quality](../design-heuristics/visual-quality.md)
 - [Color Harmony](../design-heuristics/color-harmony.md)
+
+## Mandatory before/after design scoring
+
+Use the [assessment workflow](assessment-workflow.md) and [scoreboard rubric](scoreboard-rubric.md) for pre-design and post-design evaluations. The [template](../../templates/SCOREBOARD.md) records all dimensions, evidence, coverage, comparable change and release gates. Do not substitute a visual score for technical verification.
