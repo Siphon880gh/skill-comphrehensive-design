@@ -10,3 +10,8 @@
 - All local Markdown links resolve; all SVG assets parse. New references and discovery template are linked from the master skill.
 - No excluded third-party skill or author-name references were introduced.
 - The prior demo runtime checks were not rerun for this documentation-only update; the optional Three.js runtime remains unverified. The orchestration behavior is instructional and has not been evaluated across live AI agents.
+
+## Version 3 revision checks
+- All 70 v2 file paths retained; original 21 Level 06 files match both v2 and original 20-law ZIP byte-for-byte. All 42 protected prior law, visual and example files match v2 exactly.
+- All local Markdown link targets verified. The 20 rubric weights sum to 100. Worked example arithmetic checked including changed coverage and common-set delta.
+- No browser demos changed or rerun; no new browser runtime claims. The new scoring and onboarding prompts are instructions; live agent adherence, inter-rater reliability and score validity have not been evaluated. No official Impeccable score compatibility is claimed.

@@ -18,3 +18,8 @@ This is not the official Impeccable or Awwwards skill. The package includes orig
 - [Practical design heuristics](references/design-heuristics/index.md): seven specialist modules, including 60-30-10 and optional four-role color weighting, color science, typography, spacing, component craft, motion and independent visual quality review.
 - [Discovery brief](templates/DISCOVERY.md): record choices, recommendations and assumptions.
 - Two original SVG craft illustrations. No third-party skill code or instructions have been bundled.
+
+## Version 3 additions
+- Explicit onboarding offer, per-level selection (Active / Maintain / N/A), and optional motion/3D choices; supports delegated defaults.
+- Mandatory pre-design and post-design [assessment workflow](references/11-quality-assurance/assessment-workflow.md), a [20-dimension weighted rubric](references/11-quality-assurance/scoreboard-rubric.md), [scoreboard template](templates/SCOREBOARD.md), and [worked example](examples/scoreboard-example.md).
+- Overall score with evidence coverage, per-dimension evidence and severity, comparable improvement delta and independent release gates. Greenfield plan readiness is separate from actual UI scoring. No third-party scoring skill bundled.

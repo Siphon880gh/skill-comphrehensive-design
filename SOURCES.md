@@ -24,3 +24,11 @@ New heuristic modules are independently worded synthesis of general design and f
 - [Color & Contrast](https://colorandcontrast.com/) — additional color science study resource.
 - [User Interface Wiki](https://www.userinterface.wiki/) — additional interface craft study resource.
 The last resources are suggested further reading, not copied or represented as audited in full.
+
+## Version 3 assessment references
+- Impeccable critique documentation: https://impeccable.style/docs/critique/ (design critique, usability scoring, evidence, review history).
+- Impeccable audit documentation: https://impeccable.style/docs/audit/ (technical evaluation of accessibility, performance, theming, responsive behavior and implementation integrity).
+- Impeccable onboarding documentation: https://impeccable.style/docs/onboard/ (project context).
+- Nielsen Norman Group usability heuristics: https://www.nngroup.com/articles/ten-usability-heuristics/
+- WCAG 2.2: https://www.w3.org/TR/WCAG22/
+The expanded twenty dimensions, weights, scoring formula, coverage treatment and comparable-delta rules are original synthesis, not official Impeccable scores. No third-party skill text or code imported in this revision.
