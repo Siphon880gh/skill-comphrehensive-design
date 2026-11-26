@@ -69,3 +69,7 @@ Safety, privacy, user agency and accessibility > correctness and task completion
 - [Project context template](templates/PRODUCT.md), [design tokens and direction template](templates/DESIGN.md), [motion storyboard](templates/MOTION.md), [audit template](templates/AUDIT.md), [scoreboard template](templates/SCOREBOARD.md), [worked example](examples/scoreboard-example.md).
 - [Visual examples](images/index.md) and [interactive offline demos](examples/index.html).
 - [Sources and provenance](SOURCES.md). This is an original synthesis, not an official Impeccable or Awwwards distribution.
+
+## Personal maintenance note for the author (Weng)
+
+When adding more design rules, heuristics, visual examples, or specialist references, return to the original [design skill development chat thread](https://chatgpt.com/c/6b078c3e-091c-83e8-9d5d-75f74eba00a6) for context and continuation. Deduplicate new rules, assign them to the relevant design level or cross-level heuristic module, and update the orchestration and scoring criteria where appropriate. This link is for the author’s maintenance reference, not a runtime dependency; agents do not need to open it.

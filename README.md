@@ -23,3 +23,7 @@ This is not the official Impeccable or Awwwards skill. The package includes orig
 - Explicit onboarding offer, per-level selection (Active / Maintain / N/A), and optional motion/3D choices; supports delegated defaults.
 - Mandatory pre-design and post-design [assessment workflow](references/11-quality-assurance/assessment-workflow.md), a [20-dimension weighted rubric](references/11-quality-assurance/scoreboard-rubric.md), [scoreboard template](templates/SCOREBOARD.md), and [worked example](examples/scoreboard-example.md).
 - Overall score with evidence coverage, per-dimension evidence and severity, comparable improvement delta and independent release gates. Greenfield plan readiness is separate from actual UI scoring. No third-party scoring skill bundled.
+
+## Personal maintenance note for the author (Weng)
+
+When adding more design rules, heuristics, visual examples, or specialist references, return to the original [design skill development chat thread](https://chatgpt.com/c/6b078c3e-091c-83e8-9d5d-75f74eba00a6) for context and continuation. Deduplicate new rules, assign them to the relevant design level or cross-level heuristic module, and update the orchestration and scoring criteria where appropriate. This link is for the author’s maintenance reference, not a runtime dependency; agents do not need to open it.
