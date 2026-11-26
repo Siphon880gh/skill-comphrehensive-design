@@ -1,3 +1,11 @@
+By Weng
+![Last Commit](https://img.shields.io/github/last-commit/Siphon880gh/skill-comphrehensive-design/main)
+<a target="_blank" href="https://github.com/Siphon880gh" rel="nofollow"><img src="https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub" alt="Github" data-canonical-src="https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub" style="max-width:8.5ch;"></a>
+<a target="_blank" href="https://www.linkedin.com/in/weng-fung/" rel="nofollow"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue" alt="Linked-In" data-canonical-src="https://img.shields.io/badge/LinkedIn-blue?style=flat&amp;logo=linkedin&amp;labelColor=blue" style="max-width:10ch;"></a>
+<a target="_blank" href="https://www.youtube.com/@WengTeachesCode/" rel="nofollow"><img src="https://img.shields.io/badge/Youtube-red?style=flat&logo=youtube&labelColor=red" alt="Youtube" data-canonical-src="https://img.shields.io/badge/Youtube-red?style=flat&amp;logo=youtube&amp;labelColor=red" style="max-width:10ch;"></a>
+
+Elevate your app’s design with user-centered experiences, polished aesthetics, intuitive UI patterns, compelling copywriting, and immersive 3D interactions, to name a few.
+
 # Comprehensive Design Skill Pack
 
 One orchestrating AI skill with eleven modular references. Includes the **complete, unchanged original 20 Design Laws skill and 20 PNG diagrams** under Level 06. Additional original SVG wireframes, reusable project templates and interactive examples are provided.
